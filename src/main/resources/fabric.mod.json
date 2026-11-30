@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "dupemod",
+  "version": "1.0.0",
+  "name": "Dupe Mod",
+  "description": "Single-player item duplication via /dupe or a keybind (default G).",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.dupemod.DupeMod"],
+    "client": ["com.example.dupemod.DupeModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
